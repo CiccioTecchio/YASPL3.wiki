@@ -1,4 +1,6 @@
 ## Lexical specification
+In this chapter I will describe the lexical specification of YASPL 3, the implementation of the specification in JFlex is [here](https://github.com/CiccioTecchio/YASPL3/blob/master/src/main/java/com/cicciotecchio/yaspl/lexcup/Lexer.lex).
+
 | Class | Lexem |
 |:-----:|:-------:|
 |  HEAD |   head    |
