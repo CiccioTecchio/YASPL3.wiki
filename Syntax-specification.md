@@ -110,3 +110,6 @@ precedence left UMINUS, NOT, COMMA;
 
 ## Semantic actions
 Seeing the implementation of this grammar you can see that next to each production there are semantic actions that will create the nodes of the abstract syntax tree.
+
+## The ASTVisitor class
+The ASTVisitor class visit the ast and print it in xml format, the resulting xml is present in the folder **yasplSource** with the name of **ast.xml**
