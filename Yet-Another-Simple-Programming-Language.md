@@ -1,0 +1,1 @@
+This wiki will explain the lexical, syntactical and semantic specifications of YASPL, it also contains a small example of how a YASPL script becomes a C script and finally there is the guide to import or and run the compiler
